@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Empório do Zé</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Story+Script&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Kavoon&family=Story+Script&display=swap" rel="stylesheet">
+
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:linear-gradient(135deg,#5d3780,#2E1065);
+    overflow-x:hidden;
+    color:white;
+}
+
+/* BANNER */
+
+.quadro{
+    width:100%;
+    height:100vh;
+
+    background-image:url(imgfnd.png);
+    background-size:cover;
+    background-position:center;
+
+    position:relative;
+}
+
+.overlay{
+    width:100%;
+    height:100%;
+    background-color:hsla(270,73%,35%,0.55);
+}
+
+/* LOGO */
+
+#img{
+    position:absolute;
+    top:15px;
+    left:20px;
+
+    width:60px;
+    height:60px;
+
+    border-radius:50%;
+
+    transition:.4s;
+    z-index:2;
+}
+
+#img:hover{
+    transform:scale(1.15) rotate(10deg);
+}
+
+/* TITULO */
+
+h1{
+    position:absolute;
+    top:25px;
+    width:100%;
+
+    text-align:center;
+
+    color:#E9C46A;
+
+    font-family:"Story Script",cursive;
+    font-size:6vw;
+
+    z-index:2;
+
+    animation:aparecer 2s ease;
+}
+
+/* BOTÕES */
+
+#bt1,#bt2{
+
+    width:220px;
+    height:75px;
+
+    border:none;
+    border-radius:100px;
+
+    background-color:hsla(270,73%,35%,0.95);
+
+    color:white;
+
+    font-family:"Kavoon",sans-serif;
+    font-size:170%;
+
+    cursor:pointer;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.3);
+
+    transition:.3s;
+}
+
+#bt1{
+    position:absolute;
+    top:320px;
+    left:50%;
+    transform:translateX(-120%);
+    z-index:2;
+}
+
+#bt2{
+    position:absolute;
+    top:320px;
+    left:50%;
+    transform:translateX(20%);
+    z-index:2;
+}
+
+#bt1:hover{
+    transform:translateX(-120%) translateY(-8px);
+}
+
+#bt2:hover{
+    transform:translateX(20%) translateY(-8px);
+}
+
+/* AÇAÍ */
+
+#img2{
+
+    display:block;
+
+    width:80%;
+    max-width:550px;
+
+    margin:120px auto 40px auto;
+
+    animation:flutuar 3s ease-in-out infinite;
+
+    transition:.4s;
+}
+
+#img2:hover{
+    transform:scale(1.05);
+}
+
+/* SOBRE */
+
+.sobre{
+
+    text-align:center;
+
+    padding:40px 20px;
+}
+
+.sobre h2{
+
+    color:#E9C46A;
+
+    font-family:"Kavoon",sans-serif;
+
+    font-size:42px;
+
+    margin-bottom:20px;
+}
+
+.sobre p{
+
+    max-width:800px;
+
+    margin:auto;
+
+    font-size:20px;
+
+    line-height:1.8;
+}
+
+/* VANTAGENS */
+
+.vantagens{
+
+    margin-top:50px;
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:20px;
+}
+
+.card{
+
+    width:260px;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(5px);
+
+    padding:20px;
+
+    border-radius:20px;
+
+    font-family:"Kavoon",sans-serif;
+
+    transition:.3s;
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+}
+
+/* ANIMAÇÕES */
+
+@keyframes aparecer{
+
+    from{
+        opacity:0;
+        transform:translateY(-40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes flutuar{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+}
+
+/* CELULAR */
+
+@media(max-width:768px){
+
+    h1{
+        font-size:55px;
+    }
+
+    #bt1{
+
+        left:50%;
+
+        top:250px;
+
+        transform:translateX(-50%);
+    }
+
+    #bt2{
+
+        left:50%;
+
+        top:350px;
+
+        transform:translateX(-50%);
+    }
+
+    #bt1:hover,
+    #bt2:hover{
+
+        transform:translateX(-50%) translateY(-5px);
+    }
+
+    #img2{
+
+        width:90%;
+    }
+
+    .sobre h2{
+
+        font-size:32px;
+    }
+
+    .sobre p{
+
+        font-size:18px;
+    }
+
+    .card{
+
+        width:90%;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="quadro">
+
+<div class="overlay"></div>
+
+<h1>Bem-vindo!</h1>
+
+<img id="img" src="Zeçai.png">
+
+<a href="https://wa.link/kc3szi">
+<button id="bt1">🍧 Pedir Agora</button>
+</a>
+
+<a href="https://www.google.com/maps/@-8.0772147,-34.9226296,3a,75y,245.17h,82.63t/data=!3m7!1e1!3m5!1s4Ly20ClqDHdgsF00mD-btQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D7.373386789797763%26panoid%3D4Ly20ClqDHdgsF00mD-btQ%26yaw%3D245.1745970937378!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MDYyOS4wIKXMDSoASAFQAw%3D%3D">
+<button id="bt2">📍 Local</button>
+</a>
+
+</div>
+
+<img
+id="img2"
+src="mao.png"
+data-aos="fade-up">
+
+<section class="sobre" data-aos="fade-right">
+
+<h2>🍧 O Melhor Açaí da Região</h2>
+
+<p>
+No Empório do Zé você encontra açaí cremoso,
+acompanhamentos deliciosos e atendimento de qualidade.
+Monte seu pedido do seu jeito e aproveite uma experiência incrível.
+</p>
+
+<div class="vantagens">
+
+<div class="card">
+🥤 Açaí Cremoso
+</div>
+
+<div class="card">
+🚚 Entrega Rápida
+</div>
+
+<div class="card">
+🍓 Diversos Complementos
+</div>
+
+</div>
+
+</section>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+
+AOS.init({
+    duration:1000,
+    once:true
+});
+
+</script>
+
+</body>
+</html>
